@@ -1,0 +1,531 @@
+HTML CODE :
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Software Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Tech<span>Nova.</span></h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-btn">Let's Talk</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">WELCOME TO TECHNOVA</p>
+        <h1>Building Digital<br>
+            <span>Experiences</span><br>
+            That Inspire.
+        </h1>
+        <p class="description">
+            We transform innovative ideas into powerful
+            software solutions that help businesses grow,
+            innovate and succeed.
+        </p>
+        <div class="hero-buttons">
+            <a href="#services" class="primary-btn">Explore Services →</a>
+            <a href="#about" class="secondary-btn">Discover More</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+             alt="Software developer working on computer">
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+    <div class="section-heading">
+        <p>WHO WE ARE</p>
+        <h2>Innovating Today,<br>Transforming Tomorrow.</h2>
+    </div>
+
+    <div class="about-content">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800"
+             alt="Our software development team">
+
+        <div>
+            <h3>Your Technology Partner</h3>
+            <p>
+                TechNova is a forward-thinking software company
+                dedicated to creating innovative digital products.
+                Our team combines creativity and technology to
+                deliver meaningful solutions.
+            </p>
+            <div class="stats">
+                <div><h2>50+</h2><p>Projects</p></div>
+                <div><h2>30+</h2><p>Clients</p></div>
+                <div><h2>5+</h2><p>Years Experience</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+    <div class="section-heading">
+        <p>WHAT WE DO</p>
+        <h2>Our Professional Services</h2>
+    </div>
+
+    <div class="service-grid">
+        <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Modern, responsive and powerful websites for your business.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>App Development</h3>
+            <p>Smart mobile applications for Android and iOS platforms.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>Beautiful and intuitive interfaces for better user experiences.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">☁️</div>
+            <h3>Cloud Solutions</h3>
+            <p>Secure and scalable cloud solutions for modern businesses.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🤖</div>
+            <h3>AI Solutions</h3>
+            <p>Intelligent automation and AI-powered business solutions.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🔒</div>
+            <h3>Cyber Security</h3>
+            <p>Protect your digital assets with reliable security solutions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section class="projects" id="projects">
+    <div class="section-heading">
+        <p>OUR PORTFOLIO</p>
+        <h2>Featured Projects</h2>
+    </div>
+
+    <div class="project-grid">
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+                 alt="Business analytics dashboard">
+            <h3>Business Dashboard</h3>
+            <p>Web Application</p>
+        </div>
+
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800"
+                 alt="Mobile application interface">
+            <h3>Mobile Application</h3>
+            <p>App Development</p>
+        </div>
+
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=800"
+                 alt="Website design project">
+            <h3>Creative Website</h3>
+            <p>UI/UX Design</p>
+        </div>
+    </div>
+</section>
+
+<!-- Video Section -->
+<section class="video-section">
+    <p>DISCOVER OUR WORK</p>
+    <h2>Technology That Moves Your Business Forward</h2>
+
+    <video controls poster="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200">
+        <source src="company-video.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <div class="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Let's Build Something Great!</h2>
+    </div>
+
+    <p>Have an idea? Let's discuss how we can bring it to life.</p>
+
+    <div class="contact-details">
+        <p>📧 Email: hello@technova.com</p>
+        <p>📞 Phone: +91 98765 43210</p>
+        <p>📍 Location: India</p>
+    </div>
+
+    <a href="mailto:hello@technova.com" class="primary-btn">
+        Contact Our Team →
+    </a>
+</section>
+
+<footer>
+    <h2>Tech<span>Nova.</span></h2>
+    <p>Innovating the Future Through Technology.</p>
+    <p>© 2026 TechNova. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
+
+CSS CODE :
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: #ffffff;
+}
+
+/* Navigation */
+header {
+    background: #0b1020;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+}
+
+.logo span, footer span {
+    color: #8b5cf6;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul a {
+    color: #ddd;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.navbar ul a:hover {
+    color: #a78bfa;
+}
+
+.nav-btn, .primary-btn {
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    padding: 12px 25px;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+    background: radial-gradient(circle at 80% 30%, #29205a, #080d1b 55%);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline, .section-heading p, .video-section > p {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.description {
+    color: #b7bfd0;
+    max-width: 500px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-btn {
+    border: 1px solid #a78bfa;
+    padding: 12px 25px;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 15px 50px #0008;
+}
+
+/* Common Sections */
+section {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+}
+
+/* About */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-content img {
+    width: 48%;
+    border-radius: 20px;
+}
+
+.about-content h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #b7bfd0;
+    line-height: 1.8;
+}
+
+.stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.stats h2 {
+    color: #a78bfa;
+}
+
+/* Services */
+.services {
+    background: #0d1426;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #151e35;
+    padding: 35px 25px;
+    border-radius: 18px;
+    border: 1px solid #252e48;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #8b5cf6;
+    box-shadow: 0 10px 30px #7c3aed30;
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #b7bfd0;
+    line-height: 1.7;
+}
+
+/* Projects */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #151e35;
+    padding-bottom: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-card h3, .project-card p {
+    margin: 15px 20px 0;
+}
+
+.project-card p {
+    color: #a78bfa;
+}
+
+/* Video */
+.video-section {
+    background: #111a30;
+    text-align: center;
+}
+
+.video-section h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.video-section video {
+    width: 85%;
+    max-height: 450px;
+    border-radius: 20px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+}
+
+.contact-details {
+    margin: 30px 0;
+    color: #cbd5e1;
+    line-height: 2.5;
+}
+
+/* Footer */
+footer {
+    background: #050914;
+    text-align: center;
+    padding: 35px 15px;
+    color: #aab2c5;
+}
+
+footer p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .navbar ul {
+        gap: 12px;
+    }
+
+    .service-grid, .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+
+@media(max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero, .about-content {
+        flex-direction: column;
+    }
+
+    .hero-image img, .about-content img {
+        width: 100%;
+    }
+
+    .service-grid, .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .video-section video {
+        width: 100%;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+
